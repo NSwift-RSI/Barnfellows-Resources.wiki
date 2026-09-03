@@ -1,0 +1,3 @@
+* 2023: Issue Brief: [Agricultural Producers Need Trade, Not Aid](https://www.ntu.org/library/doclib/2023/10/Agricultural-Producers-Need-Trade-Not-Aid-1-.pdf) (NTU)
+* 2025: Coalition Letter: [Trade Bailouts Should Be Needs-Based and Avoid Unnecessary Waste, Fraud](https://www.rstreet.org/outreach/coalition-trade-bailouts-should-be-needs-based-and-avoid-unnecessary-waste-fraud/)
+*2026: Paper: [Ad Hockery: Supplemental Subsidy Payments for Agriculture](https://www.aei.org/research-products/report/ad-hockery-supplemental-subsidy-payments-for-agriculture/) (AEI)
