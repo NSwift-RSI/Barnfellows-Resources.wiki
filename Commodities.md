@@ -1,0 +1,1 @@
+* 2023: Paper: [Economics of Base Updating for US Crop Program Payments](https://www.aei.org/wp-content/uploads/2023/10/Economics-of-Base-Updating-for-US-Crop-Program-Payments.pdf?x68881) (AEI)
