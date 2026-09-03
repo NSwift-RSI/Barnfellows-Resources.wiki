@@ -1,3 +1,3 @@
 * 2022: Issue Brief: [Sensible Caps on Crop Insurance and Other Farm Subsidies Make Economic and Political Sense](https://www.aei.org/research-products/report/sensible-caps-on-insurance-and-other-farm-subsidies-make-economic-and-political-sense/) (AEI)
-* 2023: Explainer: [Record High Crop Insurance Subsidies Are Unsustainable]9https://sustainableagriculture.net/blog/record-high-crop-insurance-subsidies-are-unsustainable/) (NSAC)
+* 2023: Explainer: [Record High Crop Insurance Subsidies Are Unsustainable](https://sustainableagriculture.net/blog/record-high-crop-insurance-subsidies-are-unsustainable/) (NSAC)
 * 2026:Fact Sheet: [Cashing In On Federal Crop Insurance](https://www.taxpayer.net/agriculture/cashing-in-on-federal-crop-insurance/) (TCS)
