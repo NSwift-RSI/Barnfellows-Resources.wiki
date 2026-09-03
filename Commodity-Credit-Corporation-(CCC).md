@@ -1,0 +1,2 @@
+* 2025: Fact Sheet: [The USDA Charter Act is Fiscally Irresponsible](https://www.taxpayer.net/agriculture/the-usda-charter-act-is-fiscally-irresponsible/) (TCS)
+* 2026: Paper: [The Commodity Credit Corporation, Charter Act Authority, and Congressional Primacy over Spending](https://www.aei.org/research-products/report/the-commodity-credit-corporation-charter-act-authority-and-congressional-primacy-over-spending/) (AEI)
