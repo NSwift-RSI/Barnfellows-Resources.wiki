@@ -1,2 +1,3 @@
 * 2025: Fact Sheet: [Crop Insurance and Conservation](https://www.taxpayer.net/agriculture/federal-crop-insurance-and-conservation/) (TCS)
+* 2024: Issue Brief: [Many Newly-Labeled USDA Climate-Smart Practices Lack Climate Benefits](https://www.ewg.org/research/many-newly-labeled-usda-climate-smart-conservation-practices-lack-climate-benefits) (EWG)
 * 2023: Paper: [Agricultural Conservation Programs and Climate Change](https://www.aei.org/wp-content/uploads/2023/07/Agricultural-Conservation-Programs-and-Climate-Change.pdf?x68881) (AEI)
