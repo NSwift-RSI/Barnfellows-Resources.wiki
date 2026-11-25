@@ -2,4 +2,5 @@
 * 2023: Letter: [Principles for Common Sense Farm Safety Net Reform](https://www.taxpayer.net/wp-content/uploads/2023/07/joint-farm-safety-net-reform-principles.pdf) (TCS)
 * 2023: Paper: [The Shaky Foundations of Modern Farm Policy](https://www.rstreet.org/research/the-shaky-foundations-of-modern-farm-policy/) (RSI)
 * 2023: Explainer: [Farms and the Federal Deficit](https://www.aei.org/wp-content/uploads/2023/06/Farms-and-the-Federal-Deficit.pdf?x68881) (AEI)
+* 2024: Paper: [Farm Bill Sows Dysfunction for American Agriculture](https://www.cato.org/policy-investigation/farm-bill-sows-dysfunction-american-agriculture) (Cato)
 * 2024: Report: [Unsustainable: State of the Farm Safety Net](https://sustainableagriculture.net/wp-content/uploads/2024/02/Farm-Safety-Net-Report-February-2024-Final.pdf) (NSAC)
