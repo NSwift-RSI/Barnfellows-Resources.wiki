@@ -1,1 +1,1 @@
-* 2026: Paper: [Risk Mitigation Benefits of Soil Health Practices](https://landcore.org/news-post/recent-revenue-risk-findings-from-the-heart-of-the-corn-belt) (LC)
+* 2026: Paper: [Risk Mitigation Benefits of Soil Health Practices: Revenue](https://landcore.org/news-post/recent-revenue-risk-findings-from-the-heart-of-the-corn-belt) (LC)
