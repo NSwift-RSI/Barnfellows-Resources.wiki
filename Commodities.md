@@ -1,2 +1,3 @@
 * 2023: Paper: [Economics of Base Updating for US Crop Program Payments](https://www.aei.org/wp-content/uploads/2023/10/Economics-of-Base-Updating-for-US-Crop-Program-Payments.pdf?x68881) (AEI)
+* 2023: Fact Sheet: [Family Farmers Need Support. Increasing Reference Prices Isn't the Answer.](https://farmaction.us/2023/11/03/family-farmers-need-support-increasing-reference-prices-isnt-the-answer/) (FA)
 * 2025: Explainer: [The Farm Safety Net: A Closer Look at ARC and PLC](https://sustainableagriculture.net/blog/the-farm-safety-net-a-closer-look-at-arc-and-plc/) (NSAC)
