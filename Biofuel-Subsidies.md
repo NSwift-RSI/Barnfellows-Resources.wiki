@@ -1,4 +1,4 @@
 * 2025: Paper: [The Consumer Costs and Climate Impacts of the Renewable Fuel Standard](https://www.rstreet.org/research/the-consumer-costs-and-climate-impacts-of-the-rfs/) (RSI)
 * 2025: Paper: [How the RFS Has Damaged the Environment and Hurt Taxpayers](https://www.rstreet.org/wp-content/uploads/2025/06/FINAL-RStreet-Short-144.pdf) (RSI)
-* 2025: Paper: [Biofuel Policy is Failing Consumers and the Climate](https://thebreakthrough.org/issues/food-agriculture-environment/biofuel-policy-is-failing-consumers-and-the-climate) (BI)
+* 2025: Issue Brief: [Biofuel Policy is Failing Consumers and the Climate](https://thebreakthrough.org/issues/food-agriculture-environment/biofuel-policy-is-failing-consumers-and-the-climate) (BI)
 * 2026: Issue Brief: [Classic Ethanol Excuses](https://www.rstreet.org/commentary/without-major-reforms-theres-no-excuse-for-year-round-e15/) (RSI)
