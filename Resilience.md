@@ -1,2 +1,2 @@
-* 2025: Paper: [Risk Mitigation Benefits of Soil Health Practices: Yields] (https://landcore.org/news-post/risk-mitigation-benefits-of-soil-health-practices-recent-findings) (LC)
+* 2025: Paper: [Risk Mitigation Benefits of Soil Health Practices: Yields](https://landcore.org/news-post/risk-mitigation-benefits-of-soil-health-practices-recent-findings) (LC)
 * 2026: Paper: [Risk Mitigation Benefits of Soil Health Practices: Revenue](https://landcore.org/news-post/recent-revenue-risk-findings-from-the-heart-of-the-corn-belt) (LC)
